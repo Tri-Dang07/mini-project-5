@@ -1,0 +1,102 @@
+# mini-project-5
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini-project 5: Biểu Mẫu Tổng Hợp</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Cổng Đăng Ký &amp; Liên Hệ Trực Tuyến</h1>
+    <p>Vui lòng chọn hoặc điền thông tin chính xác theo các phân vùng biểu mẫu dưới đây.</p>
+  </header>
+
+  <main class="container">
+
+    <section class="form-card" id="registration-section">
+      <h2><span class="icon">📝</span> Đăng Ký Thành Viên</h2>
+      <p class="section-desc">Tạo tài khoản học viên để truy cập kho khóa học lập trình miễn phí.</p>
+      
+      <form action="#" method="post" id="regForm">
+        
+        <div class="form-group">
+          <label for="regUser">Tên tài khoản:</label>
+          <input type="text" id="regUser" name="regUser" placeholder="Nhập tên tài khoản (ví dụ: code_newbie)" required>
+        </div>
+
+        <div class="form-group">
+          <label for="regEmail">Địa chỉ Email:</label>
+          <input type="email" id="regEmail" name="regEmail" placeholder="example@gmail.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="regPass">Mật khẩu bảo mật:</label>
+          <input type="password" id="regPass" name="regPass" placeholder="Tối thiểu 8 ký tự" required>
+        </div>
+
+        <div class="form-group">
+          <label>Giới tính:</label>
+          <div class="radio-checkbox-group">
+            <label><input type="radio" name="gender" value="nam" checked> Nam</label>
+            <label><input type="radio" name="gender" value="nu"> Nữ</label>
+            <label><input type="radio" name="gender" value="khac"> Khác</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="regCourse">Khóa học quan tâm:</label>
+          <select id="regCourse" name="regCourse" required>
+            <option value="">-- Chọn khóa học học --</option>
+            <option value="html-css">Lập trình Web cốt lõi (HTML &amp; CSS)</option>
+            <option value="javascript">JavaScript nâng cao</option>
+            <option value="reactjs">ReactJS Framework</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Hoàn tất đăng ký</button>
+      </form>
+    </section>
+
+
+    <section class="form-card" id="contact-section">
+      <h2><span class="icon">✉️</span> Gửi Lời Nhắn Liên Hệ</h2>
+      <p class="section-desc">Bạn có thắc mắc hay góp ý? Đừng ngần ngại để lại lời nhắn cho đội ngũ admin.</p>
+      
+      <form action="#" method="post" id="contactForm">
+        
+        <div class="form-group">
+          <label for="ctName">Họ và tên:</label>
+          <input type="text" id="ctName" name="ctName" placeholder="Nguyễn Văn A" required>
+        </div>
+
+        <div class="form-group">
+          <label for="ctSubject">Tiêu đề thư:</label>
+          <input type="text" id="ctSubject" name="ctSubject" placeholder="Hỏi về lịch khai giảng/Báo lỗi..." required>
+        </div>
+
+        <div class="form-group">
+          <label for="ctMessage">Nội dung chi tiết:</label>
+          <textarea id="ctMessage" name="ctMessage" placeholder="Viết thắc mắc hoặc nội dung bạn cần hỗ trợ vào đây..." required></textarea>
+        </div>
+
+        <div class="form-group checkbox-single">
+          <input type="checkbox" id="ctAgree" name="ctAgree" value="agree" required>
+          <label for="ctAgree">Tôi cam kết thông tin cung cấp phía trên hoàn toàn chính xác và chính chủ.</label>
+        </div>
+
+        <button type="submit" class="btn btn-secondary">Gửi lời nhắn ngay</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Mini-project 5 - Được thiết kế bởi Bạn. Tất cả các quyền được bảo lưu.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
